@@ -1,0 +1,11 @@
+print("Gagan jha")
+print("E.no.-03217702024")
+print()
+
+a = int(input("Enter first integer: "))
+b = int(input("Enter second integer: "))
+print("a AND b:", a & b)
+print("a OR b:", a | b)
+print("a XOR b:", a ^ b)
+print("Left Shift a by 1:", a << 1)
+print("Right Shift b by 1:", b >> 1)
